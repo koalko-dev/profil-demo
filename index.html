@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251b">
+  <meta name="description" content="Автошкола «Профиль» в Нижнем Новгороде. Подготовка водителей с 1998 года, теория и практика, индивидуальный график занятий.">
+  <title>Автошкола «Профиль» — уверенность за рулём</title>
+  <link rel="icon" href="assets/logo-auto-profil.png">
+  <style>
+    :root{--ink:#17251b;--muted:#657168;--green:#a6d52c;--green2:#c6ed62;--paper:#f5f7f1;--white:#fff;--line:#e4e9df;--dark:#101a13;--radius:24px;--shadow:0 18px 55px rgba(22,39,26,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#52701d;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--green)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(42px,6.2vw,76px);line-height:.99;letter-spacing:-.055em;margin:20px 0 22px;max-width:720px}h2{font-size:clamp(32px,4.2vw,49px);line-height:1.06;letter-spacing:-.045em;margin:14px 0 18px}h3{font-size:21px;letter-spacing:-.025em;margin-bottom:9px}.lead{font-size:18px;color:#d8e0d8;max-width:540px}.section{padding:104px 0}.section-head{max-width:650px;margin-bottom:42px}.section-head p{color:var(--muted);font-size:17px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:15px 22px;border-radius:999px;background:var(--green);color:#182216;font-weight:800;border:1px solid var(--green);transition:.2s;cursor:pointer}.btn:hover{background:var(--green2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--white);border-color:#718074}.btn.outline:hover{background:#ffffff12}.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.topbar{position:sticky;top:0;z-index:20;background:#f5f7f1ed;backdrop-filter:blur(16px);border-bottom:1px solid #e6eadf}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:190px}.brand img{width:172px;height:auto;max-height:58px;object-fit:contain}.navlinks{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700;color:#455047}.navlinks a:hover{color:#658b12}.navright{display:flex;align-items:center;gap:17px}.phone{font-weight:800;white-space:nowrap}.menu-btn{display:none;border:0;background:var(--ink);color:white;border-radius:12px;padding:10px 12px;font-size:20px}
+    .hero{background:var(--dark);color:white;position:relative;overflow:hidden;padding:70px 0 74px}.hero:before{content:"";position:absolute;width:580px;height:580px;border-radius:50%;background:radial-gradient(circle,#a6d52c35,transparent 68%);right:-100px;top:-180px}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:48px;position:relative}.hero-copy .eyebrow{color:var(--green2)}.hero-copy h1 span{color:var(--green)}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 35px}.hero-points{display:flex;gap:25px;flex-wrap:wrap;color:#d1d9d1;font-size:13px}.hero-points b{display:block;color:white;font-size:23px;letter-spacing:-.04em}.hero-photo{position:relative;min-height:450px}.hero-photo img{width:100%;height:450px;object-fit:cover;border-radius:30px 30px 120px 30px;box-shadow:0 25px 70px #0008}.photo-tag{position:absolute;left:-20px;bottom:25px;background:var(--green);color:#1a2715;padding:17px 20px;border-radius:18px;font-weight:900;box-shadow:var(--shadow)}.photo-tag small{display:block;font-weight:600;font-size:12px}
+    .trust{background:white;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:26px 0;gap:20px}.trust-item{display:flex;align-items:center;gap:12px;color:#59645b;font-size:13px}.trust-icon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:#eff6dc;display:grid;place-items:center;font-size:19px}.trust-item strong{display:block;color:var(--ink);font-size:15px}
+    .about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:70px;align-items:center}.about-photo{position:relative}.about-photo img{height:510px;width:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}.about-badge{position:absolute;right:-20px;bottom:28px;background:var(--green);padding:20px 24px;border-radius:18px;font-weight:900;font-size:20px}.about-badge small{display:block;font-size:12px;font-weight:700}.about-copy p{color:var(--muted);font-size:16px}.check-list{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:13px}.check-list li{display:flex;gap:11px;align-items:flex-start;font-weight:650}.check-list li:before{content:"✓";display:grid;place-items:center;flex:0 0 23px;height:23px;border-radius:50%;background:#e5f2c5;color:#47640e;font-size:14px;font-weight:900}
+    .features{background:#eaf0e2}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{background:white;border:1px solid #e3e9dc;border-radius:20px;padding:27px;min-height:205px}.feature .num{font-size:12px;color:#789b25;font-weight:900;letter-spacing:.12em}.feature p{color:var(--muted);margin:0;font-size:14px}.feature h3{margin-top:22px}
+    .program-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.program-card{border-radius:26px;overflow:hidden;background:white;box-shadow:var(--shadow)}.program-card img{height:250px;width:100%;object-fit:cover}.program-body{padding:27px}.program-body p{color:var(--muted)}.pill{display:inline-block;padding:7px 11px;background:#eef5df;color:#59751d;border-radius:30px;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+    .price{background:var(--dark);color:white;position:relative;overflow:hidden}.price:after{content:"";position:absolute;width:450px;height:450px;right:-100px;top:-180px;border-radius:50%;background:radial-gradient(circle,#a6d52c25,transparent 70%)}.price-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center;position:relative;z-index:1}.price .eyebrow{color:var(--green2)}.price p{color:#c3cec4}.price-box{background:#1d2b20;border:1px solid #354638;border-radius:26px;padding:32px}.price-label{font-size:13px;color:#c3cec4}.price-amount{font-size:clamp(42px,5vw,62px);font-weight:900;letter-spacing:-.06em;margin:7px 0}.price-note{font-size:13px;color:#c3cec4}.price-list{border-top:1px solid #405044;margin-top:22px;padding-top:20px;display:grid;gap:12px;font-size:14px}.price-list div{display:flex;gap:10px}.price-list span{color:var(--green2)}
+    .gallery{background:#fff}.gallery-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;grid-template-rows:220px 220px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;border-radius:18px}.gallery-grid .tall{grid-row:span 2}.gallery-grid .wide{grid-column:span 2}
+    .faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:70px}.faq-intro p{color:var(--muted)}.faq-list{display:grid;gap:10px}.faq-item{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}.faq-q{width:100%;background:none;border:0;padding:20px 22px;text-align:left;display:flex;justify-content:space-between;gap:20px;font:700 16px inherit;color:var(--ink);cursor:pointer}.faq-q span:last-child{font-size:22px;color:#72931e;transition:.2s}.faq-a{display:none;padding:0 22px 20px;color:var(--muted);font-size:14px}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+    .contact{background:#eaf0e2}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}.contact-card{background:var(--dark);color:white;border-radius:26px;padding:34px}.contact-card p{color:#c5d0c6}.contact-line{display:flex;gap:14px;margin:22px 0;align-items:flex-start}.contact-line .ico{width:40px;height:40px;border-radius:13px;background:#2c3d2c;display:grid;place-items:center;color:var(--green2);flex:0 0 40px}.contact-line small{display:block;color:#9eada0;font-size:12px}.contact-line strong{font-size:17px}.contact-photo{height:100%;min-height:390px;border-radius:26px;overflow:hidden;position:relative}.contact-photo img{width:100%;height:100%;object-fit:cover}.contact-photo:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#101a13b8)}.contact-caption{position:absolute;bottom:24px;left:25px;color:white;z-index:1;font-weight:800;font-size:20px}
+    footer{background:#101a13;color:#aab7ac;padding:28px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{display:flex;align-items:center;gap:12px}.footer-brand img{width:125px;filter:brightness(0) invert(1);opacity:.9}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--green2)}
+    @media(max-width:900px){.navlinks{gap:14px}.navlinks a{font-size:12px}.navright .btn{display:none}.hero-grid{gap:28px}.hero-photo,.hero-photo img{height:390px;min-height:390px}.about-grid,.price-grid,.faq-grid{gap:35px}.gallery-grid{grid-template-rows:180px 180px}.section{padding:80px 0}}
+        .application-form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px;box-shadow:var(--shadow);display:grid;gap:15px}.application-form h3{margin:0 0 2px}.application-form>p{margin:0 0 4px;color:var(--muted);font-size:14px}.form-field{display:grid;gap:7px}.form-field label{font-size:13px;font-weight:800;color:#39443a}.form-field input,.form-field select,.form-field textarea{width:100%;border:1px solid #dce3d6;border-radius:12px;background:#fbfcf9;padding:14px 15px;font:inherit;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px #8eae3825}.form-field textarea{min-height:92px;resize:vertical}.form-consent{display:flex;align-items:flex-start;gap:10px;font-size:12px;color:var(--muted);line-height:1.45}.form-consent input{margin-top:3px;accent-color:var(--green);flex:0 0 auto}.form-note{font-size:12px;color:var(--muted);margin:0}.form-status{font-size:13px;font-weight:700;color:#52701d;min-height:18px;margin:0}
+    @media(max-width:700px){.wrap{width:min(100% - 32px,560px)}.nav{height:70px}.brand img{width:145px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:#f5f7f1;padding:18px 22px 24px;box-shadow:0 15px 25px #0001;flex-direction:column;align-items:flex-start;gap:18px}.navlinks.show{display:flex}.navright .phone{font-size:13px}.hero{padding:52px 0 48px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero-photo{min-height:300px}.hero-photo img{height:300px;border-radius:22px 22px 75px 22px}.photo-tag{left:10px;bottom:14px;padding:12px 15px}.hero-points{gap:18px}.hero-points b{font-size:20px}.lead{font-size:16px}h1{font-size:48px}.trust-grid{grid-template-columns:1fr 1fr;gap:18px;padding:22px 0}.trust-item{font-size:12px}.trust-item strong{font-size:13px}.section{padding:68px 0}.section-head{margin-bottom:28px}.about-grid,.price-grid,.faq-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.about-photo{order:2}.about-photo img{height:350px}.about-badge{right:10px}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:20px;min-height:190px}.feature h3{font-size:18px}.program-grid{grid-template-columns:1fr}.program-card img{height:220px}.price-box{padding:25px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px}.gallery-grid .tall{grid-row:span 2}.gallery-grid .wide{grid-column:span 2}.contact-photo{min-height:260px}.footer-row{align-items:flex-start;flex-direction:column}.footer-brand img{width:110px}}
+    @media(max-width:390px){.navright .phone{display:none}.feature-grid{grid-template-columns:1fr}.gallery-grid{grid-template-rows:130px 130px 130px}h1{font-size:42px}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Автошкола Профиль — главная"><img src="assets/logo-auto-profil.png" alt="Профиль — автошкола"></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">О нас</a><a href="#training">Обучение</a><a href="#price">Стоимость</a><a href="#gallery">Фотографии</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+    </nav>
+    <div class="navright"><a class="phone" href="tel:+78314146460">(831) 414-64-60</a><a class="btn" href="#contacts">Записаться <span>↗</span></a><button class="menu-btn" id="menuBtn" aria-label="Открыть меню" aria-expanded="false">☰</button></div>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Автошкола в центре Нижнего Новгорода</span>
+        <h1>Уверенность<br>за <span>рулём</span> начинается здесь</h1>
+        <p class="lead">Обучаем безопасному вождению с 1998 года. <br>Помогаем освоить теорию, получить практические навыки и уверенно чувствовать себя на дороге.</p>
+        <div class="hero-actions"><a class="btn" href="tel:+78314146460">Позвоните (831) 414-64-60<span>↗</span></a><a class="btn outline" href="#training">Узнать об обучении</a></div>
+        <div class="hero-points">
+          <div><b>Более 100.000</b><span>водителей подготовили</span></div>
+          <div><b>Безлимит</b><span>практических занятий*</span></div>
+          <div><b>Гибко</b><span>подбираем расписание</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/raps-auto-2.jpg" alt="Автомобиль автошколы на учебной площадке">
+        <div class="photo-tag">Учимся на практике<small>Постепенно и уверенно</small></div>
+      </div>
+    </div>
+  </section>
+  <section class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item"><span class="trust-icon">✦</span><div><strong>С 1998 года</strong>Опыт подготовки водителей</div></div>
+      <div class="trust-item"><span class="trust-icon">↗</span><div><strong>Без скрытых платежей</strong>Понятная система оплаты</div></div>
+      <div class="trust-item"><span class="trust-icon">◷</span><div><strong>Удобный график</strong>Утро, день и вечер</div></div>
+      <div class="trust-item"><span class="trust-icon">◎</span><div><strong>Индивидуальный подход</strong>Внимание каждому курсанту</div></div>
+    </div>
+  </section>
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div class="about-photo"><img src="assets/classroom.jpg" alt="Учебный класс автошколы Профиль"><div class="about-badge">С 1998 года<small>готовим к самостоятельной дороге</small></div></div>
+      <div class="about-copy">
+        <span class="eyebrow">О школе</span><h2>Учимся водить —<br>а не просто сдавать</h2>
+        <p>Автошкола «Профиль плюс» занимается подготовкой водителей с 1998 года. В учебном процессе сочетаются теория, практика и внимательное отношение к каждому курсанту.</p>
+        <p>Учебные классы и автодром расположены удобно для жителей и работающих в центре города. Часть разделов курса можно изучать дистанционно.</p>
+        <ul class="check-list">
+          <li>Квалифицированный преподавательский состав</li>
+          <li>Индивидуальный график практических занятий</li>
+          <li>Возможность дистанционного изучения отдельных тем</li>
+          <li>Возможность поэтапной оплаты обучения</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section features">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Почему выбирают «Профиль плюс»?</span><h2>Комфортный путь к водительскому удостоверению</h2><p>Организуем обучение так, чтобы его было проще совместить с работой, учёбой и повседневными делами.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="num">01 / ГРАФИК</span><h3>Занятия в удобное время</h3><p>Утренние, дневные и вечерние группы. Вождение планируется индивидуально.</p></article>
+        <article class="feature"><span class="num">02 / ОПЛАТА</span><h3>Платите поэтапно</h3><p>Можно приступить к занятиям без предварительной оплаты и вносить оплату в течение курса.</p></article>
+        <article class="feature"><span class="num">03 / ПРАКТИКА</span><h3>Практика без ограничений</h3><p>Количество предоставляемых практических занятий не ограничено; оплачиваются фактически проведённые занятия.</p></article>
+        <article class="feature"><span class="num">04 / ПОДДЕРЖКА</span><h3>Помощь при подготовке</h3><p>Директор автошколы, Казакова Наталья Викторовна, в прошлом сотрудник ГИБДД, майор полиции. Имеет почти 30-летний стаж работы в области контроля и надзора за безопасностью дорожного движения.</p></article>
+        <article class="feature"><span class="num">05 / ОПЫТ</span><h3>ТОП-5</h3><p>Автошкола «Профиль плюс» занимается подготовкой водителей с 1998 года, при этом стабильно входит в пятерку лучших по результатам сдачи экзаменов в ГИБДД.</p></article>
+        <article class="feature"><span class="num">06 / ВНИМАНИЕ</span><h3>Индивидуальный подход</h3><p>Если не получается посетить занятие по расписанию, можно согласовать индивидуальное занятие с преподавателем.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="training">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Обучение</span><h2>Теория, практика и подготовка к экзамену</h2><p>Все основные этапы обучения — в одном месте. Подробности и актуальные условия можно уточнить у администратора.</p></div>
+      <div class="program-grid">
+        <article class="program-card"><img src="assets/road-signs.jpg" alt="Учебный стенд с дорожными знаками"><div class="program-body"><span class="pill">Теоретическая подготовка</span><h3>Разбираемся в правилах дорожного движения</h3><p>Занятия в классе, учебная литература и видеоуроки. Для удобства часть разделов курса доступна дистанционно.</p></div></article>
+        <article class="program-card"><img src="assets/practice-cones.jpg" alt="Практическое занятие на автодроме"><div class="program-body"><span class="pill">Практическое вождение</span><h3>От первых упражнений к уверенной езде</h3><p>Практические занятия на учебной площадке и индивидуальный график вождения. Количество занятий не ограничено.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section class="section price" id="price">
+    <div class="wrap price-grid">
+      <div><span class="eyebrow">Стоимость и оплата</span><h2>Прозрачно и без скрытых платежей</h2><p>Стоимость базового курса составляет 17 000 ₽. Вождение оплачивается отдельно — по фактически проведённым занятиям.</p><p>Возможна беспроцентная рассрочка в течение курса, наличный и безналичный расчёт. Для студентов и учащихся предусмотрены скидки.</p><a class="btn" href="tel:+78314146460">Звоните (831) 414-64-60 ↗</a></div>
+      <div class="price-box"><div class="price-label">Базовый курс</div><div class="price-amount">17 000 ₽</div><div class="price-note">Теория, литература, видеоуроки и внутренний экзамен</div><div class="price-list"><div><span>✓</span> Внутренний экзамен и пересдачи</div><div><span>✓</span> Дополнительные индивидуальные занятия</div><div><span>✓</span> Поэтапная оплата без процентов</div><div><span>✓</span> Практика оплачивается отдельно по факту</div></div></div>
+    </div>
+  </section>
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Наша автошкола</span><h2>Знакомьтесь с местом, где начинается ваш путь</h2></div>
+      <div class="gallery-grid">
+        <img class="tall" src="assets/golf.jpg" alt="Учебный автомобиль Volkswagen Golf">
+        <img src="assets/autodrome-1.jpg" alt="Учебный автодром">
+        <img src="assets/logan-front.jpg" alt="Учебный автомобиль Renault Logan">
+        <img class="wide" src="assets/autodrome-2.jpg" alt="Разметка и дорожные знаки на площадке">
+      </div>
+    </div>
+  </section>
+  <section class="section" id="faq">
+    <div class="wrap faq-grid">
+      <div class="faq-intro"><span class="eyebrow">Вопросы и ответы</span><h2>Остались вопросы?</h2><p>Собрали ответы на наиболее частые вопросы. Актуальные условия можно подтвердить по телефону.</p><a class="btn dark" href="tel:+78314146460">Спросить по телефону ↗</a></div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-q"><span>Возможно ли обучение и сдача экзаменов в ГИБДД при отсутствии постоянной регистрации в Нижнем Новгороде?</span><span>＋</span></button><div class="faq-a">Да. Жители любого региона Российской Федерации (в том числе и иностранные граждане), прошедшие курс обучения в нашей школе, могут сдавать экзамены с группой и получать водительское удостоверение в любом регионе Российской Федерации.</div></div>
+        <div class="faq-item"><button class="faq-q"><span>Работаю по графику 2 х 2 и поэтому не смогу посещать все теоретические занятия согласно расписанию. Как быть?</span><span>＋</span></button><div class="faq-a">Если вы не можете посетить теоретическое занятие по расписанию, преподаватель может провести требуемое занятие индивидуально в удобное время без дополнительной оплаты.</div></div>
+        <div class="faq-item"><button class="faq-q"><span>С какого возраста можно начать обучение?</span><span>＋</span></button><div class="faq-a">Лицензия нашей школы разрешает проходить обучение с 16 лет, сдавать экзамен в ГИБДД на получение водительского удостоверения по достижении 17-летнего возраста при согласии со стороны родителей или законных представителей несовершеннолетнего кандидата в водители.</div></div>
+        <div class="faq-item"><button class="faq-q"><span>Как проходят повторные экзамены для тех, кто не сдал с первого раза?</span><span>＋</span></button><div class="faq-a">Пересдача теоретической или практической части внутреннего экзамена - без оплаты. Пересдача экзамена в ГИБДД проводится при оплате 1000 рублей. Дату переэкзаменовки назначают в ГИБДД (обычно это через 20-30 дней), экзамен повторно проводится с участием представителя автошколы.</div></div>
+        <div class="faq-item"><button class="faq-q"><span>Можно ли подготовиться к теоретическому экзамену после лишения прав?</span><span>＋</span></button><div class="faq-a">Да. Для возврата водительского удостоверения после истечения срока наказания лицам, лишенным права управления, необходимо сдать в ГИБДД теоретический экзамен. Для большого количества водителей — это сложное испытание, так как многие правила забываются (особенно цифровые значения). Кроме того, экзаменационные билеты меняются каждый год, вводятся новые правила и новые вопросы. Автошкола «Профиль+» предлагает проведение подготовки для успешной сдачи экзамена. 100-процентный результат!!</div></div>
+        <div class="faq-item"><button class="faq-q"><span>Предусмотрено ли обучение для людей с ограничениями слуха или речи?</span><span>＋</span></button><div class="faq-a">Для инвалидов и лиц с ограниченными возможностями здоровья предоставляются услуги по обучению лиц с ограничениями речи и слуха в индивидуальном порядке.</div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section contact" id="contacts">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">Контакты</span><h2>Сделайте первый шаг к водительскому удостоверению</h2><p>Оставьте заявку — свяжемся с вами и ответим на вопросы об обучении, расписании и стоимости.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Автошкола «Профиль»</h3><p>Будем рады видеть вас на занятиях.</p>
+          <div class="contact-line"><span class="ico">☎</span><div><small>Телефоны</small><strong><a href="tel:+78314146460">(831) 414-64-60</a><br><a href="tel:+78314371279">(831) 437-12-79</a></strong></div></div>
+          <div class="contact-line"><span class="ico">✉</span><div><small>Электронная почта</small><strong><a href="mailto:profilplys@inbox.ru">profilplys@inbox.ru</a></strong></div></div>
+          <div class="contact-line"><span class="ico">⌖</span><div><small>Адрес</small><strong>Нижний Новгород,<br>ул. Фрунзе, 21</strong></div></div>
+          <a class="btn" href="tel:+78314146460" style="width:100%;margin-top:12px">Позвонить в автошколу ↗</a>
+        </div>
+        <form class="application-form" id="applicationForm">
+  <h3>Оставить заявку на обучение</h3>
+  <p>Заполните форму — мы получим вашу заявку и перезвоним.</p>
+  <div class="form-field"><label for="appName">Ваше имя *</label><input id="appName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required maxlength="80"></div>
+  <div class="form-field"><label for="appPhone">Номер телефона *</label><input id="appPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required maxlength="30"></div>
+  <div class="form-field"><label for="appCourse">Что вас интересует?</label><select id="appCourse" name="course"><option value="Обучение на категорию B">Обучение на категорию B</option><option value="Восстановление навыков вождения">Восстановление навыков вождения</option><option value="Подготовка к теоретическому экзамену">Подготовка к теоретическому экзамену</option><option value="Другое / нужна консультация">Другое / нужна консультация</option></select></div>
+  <div class="form-field"><label for="appMessage">Комментарий</label><textarea id="appMessage" name="message" placeholder="Удобное время для звонка или ваш вопрос" maxlength="1000"></textarea></div>
+  <label class="form-consent"><input type="checkbox" id="appConsent" required><span>Согласен(на) на обработку персональных данных для ответа на заявку. *</span></label>
+  <button class="btn" type="submit">Подготовить заявку <span>↗</span></button>
+  <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+</form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand"><img src="assets/logo-auto-profil.png" alt=""><span>© 1998-<span id="year"></span> Автошкола «Профиль»</span></div><div class="footer-links"><a href="#about">О нас</a><a href="#training">Обучение</a><a href="#price">Стоимость</a><a href="#contacts">Контакты</a></div><span>Автошкола в центре Нижнего Новгорода</span></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const nav=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>{const opened=nav.classList.toggle('show');menuBtn.setAttribute('aria-expanded',opened?'true':'false');menuBtn.textContent=opened?'×':'☰';});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('show');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+  document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  (function () {
+    var form = document.getElementById('applicationForm');
+    var status = document.getElementById('formStatus');
+    var btn = form.querySelector('button[type="submit"]');
+    var btnText = btn.innerHTML;
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      var data = {
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        course: form.course.value,
+        message: form.message.value.trim(),
+        consent: form.consent.checked ? 'да' : 'нет',
+        _subject: 'Заявка на обучение — автошкола «Профиль» — ' + form.name.value.trim(),
+        _template: 'table',
+        _captcha: 'false'
+      };
+
+      btn.disabled = true;
+      status.textContent = 'Отправляем заявку…';
+
+      try {
+        var resp = await fetch('https://formsubmit.co/ajax/profilplys@inbox.ru', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+
+        if (resp.ok) {
+          form.reset();
+          status.textContent = 'Заявка отправлена! Мы свяжемся с вами в ближайшее время.';
+        } else {
+          status.textContent = 'Не удалось отправить. Попробуйте ещё раз или позвоните нам.';
+        }
+      } catch (err) {
+        status.textContent = 'Ошибка сети. Проверьте интернет и попробуйте ещё раз.';
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = btnText;
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
